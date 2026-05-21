@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dominican Eli'z Restaurant - comida dominicana auténtica, platos criollos, desayunos, almuerzos, mariscos, pastas, bebidas y pedidos online." />
+  <meta name="keywords" content="Dominican Eli'z Restaurant, comida dominicana, restaurante dominicano, Mao Valverde, Esperanza, delivery, pedidos online" />
+  <meta name="author" content="Dominican Eli'z Restaurant" />
+  <title>Dominican Eli'z Restaurant | Comida Dominicana Auténtica</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-content">
+      <span>📍 Mao / Esperanza, República Dominicana</span>
+      <span>🕘 Lun-Sáb 9:00 AM - 9:00 PM | Dom 10:00 AM - 8:00 PM</span>
+      <a href="tel:+18090000000">📞 +1 (929) 257-5574</a>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="logo">
+        <span class="logo-mark">DE</span>
+        <span>Dominican Eli'z</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#menu">Menú</a></li>
+        <li><a href="#ordenar">Ordenar</a></li>
+        <li><a href="#reservas">Reservas</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Sabor dominicano auténtico</p>
+          <h1>Disfruta la mejor comida criolla en Dominican Eli'z Restaurant</h1>
+          <p class="hero-description">Platos fuertes, desayunos, mariscos, pastas, ensaladas, bebidas naturales y combos preparados con el sabor de casa.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#ordenar">Ordenar ahora</a>
+            <a class="btn secondary" href="#menu">Ver menú</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>100%</strong><span>Sabor criollo</span></div>
+            <div><strong>Online</strong><span>Pedidos rápidos</span></div>
+            <div><strong>Fresh</strong><span>Ingredientes frescos</span></div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="food-circle">🍛</div>
+          <h2>Especial del día</h2>
+          <p>Arroz, habichuela, carne guisada, ensalada y plátano maduro.</p>
+          <span class="price">RD$ 350</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="container feature-grid">
+        <article><span>🍽️</span><h3>Comida criolla</h3><p>Recetas dominicanas con sazón tradicional.</p></article>
+        <article><span>🛵</span><h3>Delivery</h3><p>Ordena rápido por WhatsApp o teléfono.</p></article>
+        <article><span>🎉</span><h3>Reservaciones</h3><p>Separa tu espacio para familia y eventos.</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Nuestro menú</p>
+          <h2>Elige tu plato favorito</h2>
+          <p>Selecciona por categoría y agrega platos a tu pedido.</p>
+        </div>
+        <div class="category-filter" id="categoryFilter"></div>
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
+
+    <section class="section order-section" id="ordenar">
+      <div class="container order-grid">
+        <div>
+          <p class="eyebrow">Pedidos online</p>
+          <h2>Tu orden</h2>
+          <p>Agrega platos del menú y envía tu pedido por WhatsApp. Puedes cambiar el número de WhatsApp en el archivo <strong>script.js</strong>.</p>
+          <div class="cart" id="cartItems">
+            <p class="empty-cart">Tu carrito está vacío.</p>
+          </div>
+          <div class="cart-total">
+            <span>Total estimado:</span>
+            <strong id="cartTotal">RD$ 0</strong>
+          </div>
+          <a class="btn primary full" id="whatsappOrder" href="#">Enviar pedido por WhatsApp</a>
+        </div>
+        <div class="order-card">
+          <h3>¿Cómo ordenar?</h3>
+          <ol>
+            <li>Elige tus platos favoritos.</li>
+            <li>Presiona “Agregar”.</li>
+            <li>Envía tu pedido por WhatsApp.</li>
+            <li>Confirma dirección, pago y entrega.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reservas">
+      <div class="container reservation-box">
+        <div>
+          <p class="eyebrow">Reservaciones</p>
+          <h2>Reserva para tu familia o evento</h2>
+          <p>Contáctanos para cumpleaños, reuniones familiares, almuerzos empresariales y celebraciones especiales.</p>
+        </div>
+        <a class="btn secondary" href="https://wa.me/18090000000?text=Hola,%20quiero%20hacer%20una%20reservación" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+      </div>
+    </section>
+
+    <section class="section about" id="nosotros">
+      <div class="container about-grid">
+        <div class="about-image">🇩🇴</div>
+        <div>
+          <p class="eyebrow">Sobre nosotros</p>
+          <h2>El sabor dominicano que une familias</h2>
+          <p>Dominican Eli'z Restaurant nace con el propósito de llevar a cada mesa el sabor auténtico de la cocina dominicana: platos criollos, comida fresca, buen servicio y ambiente familiar.</p>
+          <p>Nuestra misión es ofrecer una experiencia deliciosa, rápida y confiable, tanto en el restaurante como en pedidos online.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contacto">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Contacto</p>
+          <h2>Visítanos o escríbenos</h2>
+          <p><strong>Dirección:</strong> Mao / Esperanza, República Dominicana</p>
+          <p><strong>Teléfono:</strong> +1 (929) 257-5574</p>
+          <p><strong>Email:</strong> info@domeliz.com</p>
+          <p><strong>Horario:</strong> Lun-Sáb 9:00 AM - 9:00 PM | Dom 10:00 AM - 8:00 PM</p>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <input type="text" placeholder="Tu nombre" required>
+          <input type="tel" placeholder="Tu teléfono" required>
+          <textarea placeholder="Mensaje" rows="5" required></textarea>
+          <button class="btn primary" type="submit">Enviar mensaje</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 Dominican Eli'z Restaurant. Todos los derechos reservados.</p>
+      <p>Website creado para pedidos online, reservaciones y crecimiento digital.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
